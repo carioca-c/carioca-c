@@ -7,7 +7,7 @@ on:
   push:
     branches: [main]
     paths:
-      - "scripts/update_stats.py"
+      - "scripts/update_stats.js"
       - ".github/workflows/update-stats.yml"
 
 permissions:
@@ -20,15 +20,10 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v4
 
-      - name: Set up Python
-        uses: actions/setup-python@v5
-        with:
-          python-version: "3.x"
-
-      - name: Generate charts from GitHub API
+      - name: Generate charts using GitHub API
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: python scripts/update_stats.py
+        run: node scripts/update_stats.js
 
       - name: Commit updated charts
         run: |
