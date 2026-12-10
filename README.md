@@ -26,20 +26,5 @@ Hello world, I'm Daniel, I have 17 Years old, be very welcome.
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" height="40" alt="Node.js" />
 </div>
 
-### 📊 GitHub Statistics
 
-<div align="center">
-  <img src="./assets/commits.svg" width="100%" alt="GitHub commit activity chart" />
-</div>
 
-### 💻 Most Used Languages
-
-<div align="center">
-  <img src="./assets/languages.svg" width="100%" alt="Most used programming languages across selected repositories" />
-</div>
-
-### 🔥 Contribution Activity
-
-<div align="center">
-  <img src="https://streak-stats.demolab.com?user=carioca-c&theme=dracula&hide_border=true" height="180" alt="GitHub contribution streak" />
-</div>
