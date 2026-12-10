@@ -42,16 +42,6 @@
 
 ###
 
-<div data-importer="stats" align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=carioca-c&show_icons=true&include_all_commits=true&count_private=true&theme=dracula&hide_border=true" height="180" alt="GitHub statistics" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=carioca-c&layout=compact&langs_count=10&theme=dracula&hide_border=true" height="180" alt="Most used programming languages" />
-</div>
-
-###
-
-<h3 data-importer="text" align="left">🔥 Contribution Activity</h3>
-
-###
 
 <div align="center">
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=carioca-c&theme=dracula&hide_border=true&area=true" width="100%" alt="GitHub contribution activity graph" />
