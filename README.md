@@ -29,19 +29,17 @@ Hello world, I'm Daniel, I have 17 Years old, be very welcome.
 ### 📊 GitHub Statistics
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=carioca-c&show_icons=true&include_all_commits=true&count_private=true&theme=dracula&hide_border=true" height="180" alt="GitHub statistics" />
+  <img src="./assets/commits.svg" width="100%" alt="GitHub commit activity chart" />
 </div>
 
 ### 💻 Most Used Languages
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=carioca-c&layout=compact&langs_count=10&theme=dracula&hide_border=true" height="180" alt="Most used programming languages" />
+  <img src="./assets/languages.svg" width="100%" alt="Most used programming languages across selected repositories" />
 </div>
 
 ### 🔥 Contribution Activity
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=carioca-c&theme=dracula&hide_border=true&area=true" width="100%" alt="GitHub contribution activity graph" />
-  <br />
   <img src="https://streak-stats.demolab.com?user=carioca-c&theme=dracula&hide_border=true" height="180" alt="GitHub contribution streak" />
 </div>
